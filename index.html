@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-br"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NewTecnologias — Loja</title>
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+
+<header class="nt-header">
+  <div class="nt-top">
+    <a href="index.html" class="nt-logo"><img src="assets/img/logo.png" alt="NewTecnologias"></a>
+    <form class="nt-search" id="ntSearchForm">
+      <input type="search" id="ntSearchInput" placeholder="Buscar produtos..." aria-autocomplete="list" aria-expanded="false">
+      <button class="nt-search-btn" type="submit">Buscar</button>
+      <ul id="ntSuggestions" class="card" style="position:absolute;top:42px;left:0;right:0;list-style:none;margin:0;padding:6px;display:grid;gap:6px" hidden></ul>
+    </form>
+    <nav class="nt-actions">
+      <a class="nt-link" href="index.html">Início</a>
+      <a class="nt-link" href="#">Produtos</a>
+      <a class="nt-link" href="#">Ofertas</a>
+      <a class="nt-link" href="#">Contato</a>
+      <a class="nt-link" href="#">Carrinho</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <h1>Produtos em destaque</h1>
+  <div class="grid">
+    <div class="card">
+      <img src="assets/img/fone-max-1.jpg" alt="Fone Max">
+      <h3>Fone Max — Bluetooth 5.3</h3>
+      <div class="price">R$ 149,90</div>
+      <a class="btn btn-red" href="produto-fone-max.html">Ver produto</a>
+    </div>
+    <div class="card">
+      <img src="assets/img/relogio-ultra-1.jpg" alt="Smartwatch Ultra">
+      <h3>Smartwatch Ultra</h3>
+      <div class="price">R$ 169,90</div>
+      <a class="btn btn-orange" href="produto-relogio-ultra.html">Ver produto</a>
+    </div>
+    <div class="card">
+      <img src="assets/img/kit-duo-1.jpg" alt="Kit Duo">
+      <h3>Kit Duo (Fone + Relógio)</h3>
+      <div class="price">R$ 300,00</div>
+      <a class="btn btn-green" href="produto-kit-duo.html">Ver produto</a>
+    </div>
+  </div>
+  <p class="footer">© NewTecnologias — Frete grátis por tempo limitado.</p>
+</div>
+<script src="assets/js/site.js" defer></script>
+</body></html>

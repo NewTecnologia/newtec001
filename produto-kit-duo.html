@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-br"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Duo (Fone + Relógio) — NewTecnologias</title>
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+
+<header class="nt-header">
+  <div class="nt-top">
+    <a href="index.html" class="nt-logo"><img src="assets/img/logo.png" alt="NewTecnologias"></a>
+    <form class="nt-search" id="ntSearchForm">
+      <input type="search" id="ntSearchInput" placeholder="Buscar produtos..." aria-autocomplete="list" aria-expanded="false">
+      <button class="nt-search-btn" type="submit">Buscar</button>
+      <ul id="ntSuggestions" class="card" style="position:absolute;top:42px;left:0;right:0;list-style:none;margin:0;padding:6px;display:grid;gap:6px" hidden></ul>
+    </form>
+    <nav class="nt-actions">
+      <a class="nt-link" href="index.html">Início</a>
+      <a class="nt-link" href="#">Produtos</a>
+      <a class="nt-link" href="#">Ofertas</a>
+      <a class="nt-link" href="#">Contato</a>
+      <a class="nt-link" href="#">Carrinho</a>
+    </nav>
+  </div>
+</header>
+
+<div id="bgSlides"></div>
+<section class="container hero">
+  <div class="left card">
+    <div class="gallery">
+      <img id="mainImg" class="main-img" src="" alt="Kit Duo (Fone + Relógio)">
+      <div id="zoomLens" class="zoom"></div>
+      <div class="thumbs"><img data-src="assets/img/kit-duo-1.jpg" src="assets/img/kit-duo-1.jpg" alt="thumb">
+<img data-src="assets/img/kit-duo-2.jpg" src="assets/img/kit-duo-2.jpg" alt="thumb">
+<img data-src="assets/img/kit-duo-1.jpg" src="assets/img/kit-duo-1.jpg" alt="thumb"></div>
+    </div>
+  </div>
+  <div class="right card">
+    <h1 class="title">Kit Duo (Fone + Relógio)</h1>
+    <div class="price">R$ 300,00</div>
+    <ul class="bullets">
+      <li>Bluetooth estável e baixa latência</li>
+      <li>Conforto prolongado e ajuste ergonômico</li>
+      <li>Bateria de longa duração</li>
+      <li>Garantia de 90 dias</li>
+    </ul>
+    <div class="promo">
+      <div class="promo-text"><strong>Promoção por tempo limitado</strong></div>
+      <div class="countdown" id="countdown">
+        <div class="unit"><div class="num h">00</div><div>Horas</div></div>
+        <div class="unit"><div class="num m">00</div><div>Min</div></div>
+        <div class="unit"><div class="num s">00</div><div>Seg</div></div>
+      </div>
+    </div>
+    <form class="lead" action="https://formsubmit.co/newtecnologias00@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Novo Lead - Kit Duo (Fone + Relógio)">
+      <input type="hidden" name="produto" value="Kit Duo (Fone + Relógio)">
+      <input type="text" name="nome" placeholder="Nome completo" required>
+      <input type="tel" name="telefone" placeholder="WhatsApp" required>
+      <input type="email" name="email" placeholder="E-mail" required>
+      <input type="text" name="cpf" placeholder="CPF" required>
+      <input type="text" name="cep" placeholder="CEP" required>
+      <input type="text" name="endereco" placeholder="Endereço" required>
+      <input type="text" name="cidade" placeholder="Cidade" required>
+      <input type="text" name="estado" placeholder="Estado" required>
+      <button type="submit" class="btn btn-green">Continuar para pagamento</button>
+    </form>
+    <a class="btn btn-green" href="https://pag.ae/7_Z83-WKs" target="_blank" rel="noopener">Comprar agora</a>
+  </div>
+</section>
+<section class="testimonials container">
+  <div class="t-item"><div class="t-stars">★★★★★</div><p>Qualidade excelente. Vale cada real!</p><div class="t-name">Bruna S.</div></div>
+  <div class="t-item"><div class="t-stars">★★★★★</div><p>Entrega rápida e bateria dura muito.</p><div class="t-name">Carlos M.</div></div>
+  <div class="t-item"><div class="t-stars">★★★★☆</div><p>Ótimo custo-benefício, recomendo.</p><div class="t-name">Thiago R.</div></div>
+</section>
+<p class="footer">© NewTecnologias — Frete grátis hoje.</p>
+<script src="assets/js/site.js" defer></script>
+<script>
+  bgCarousel(["assets/img/kit-duo-1.jpg", "assets/img/kit-duo-2.jpg", "assets/img/kit-duo-1.jpg"], 4000);
+  galleryWithZoom('#mainImg','.thumbs img','#zoomLens');
+  startCountdown('#countdown', 24);
+</script>
+</body></html>
